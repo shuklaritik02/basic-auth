@@ -1,8 +1,8 @@
-import { transporter } from "./mailTranspoter";
+import { transporter } from "./mailTranspoter.js";
 
 export const sendResetPasswordEmail = async (email, token) => {
     
-const verifyLink = `http://localhost:8080/api/v1/users/verify-email?token=${token}`;
+const resetLink = `http://localhost:8080/api/v1/users/reset-password?token=${token}`;
 
   await transporter.sendMail({
     from: "Auth App",

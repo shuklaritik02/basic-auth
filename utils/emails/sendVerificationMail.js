@@ -1,4 +1,4 @@
-import { transporter } from "./mailTranspoter";
+import { transporter } from "./mailTranspoter.js";
 
 export const sendVerificationEmail = async (email, token) => {
 
